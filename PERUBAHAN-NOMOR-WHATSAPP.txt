@@ -1,0 +1,11 @@
+PERUBAHAN NOMOR WHATSAPP
+
+Nomor tujuan tombol Mulai Konsultasi: 085640100044
+Format tautan WhatsApp: 6285640100044
+
+File utama:
+- src/data/defaultContent.ts
+- src/components/PublicSite.tsx
+- src/lib/contentStore.ts
+
+Nomor Indonesia yang diawali 0 akan otomatis diubah ke format 62 untuk tautan wa.me.
